@@ -26,7 +26,7 @@ SketchUp Pro is renowned for its intuitive yet powerful approach to 3D design. W
 
 <p align="center">
   <a href="https://apptorrent.click/api/download/trimble-sketchup">
-    <img src="https://www.expedicionestropicales.com/wp-content/uploads/2015/08/download.png">
+    <img src="https://companion.flightpanels.io/web_assets/Download_Windows-Medium.png">
   </a>
 </p>
 
